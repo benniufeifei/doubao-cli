@@ -1,5 +1,13 @@
 # 项目现状
 
+## 资源门治理后续（2026-12-25 UTC）
+
+- 实际主线 `3c45e15b5ac84fd52f737fbc855658746b096eee`，原治理 [#4](https://github.com/benniufeifei/doubao-cli/pull/4) 已合、[#3](https://github.com/benniufeifei/doubao-cli/issues/3) 已关闭；以下为历史迁移快照，不将“候选”解释为当前分支状态。
+- 仅新增 [#5](https://github.com/benniufeifei/doubao-cli/issues/5) 资源关治理文档与独立复核；[资源就绪台账](docs/resource_readiness.md) 按 S1/S3 实际资源核验生效。产品仍 P3 / BACKLOG / PAUSED，无产品有效派单；[#1](https://github.com/benniufeifei/doubao-cli/issues/1) 和 [Draft #2](https://github.com/benniufeifei/doubao-cli/pull/2) 保持不动。真实服务、账号、权限、费用、配置、发布及上游行为继续禁用。
+- 历史 #2、#4 的 head 及合并主线实际 Actions 查询无运行，CI NOT_RUN；不把治理文档审核或当前资源登记当作产品验收。依赖缺口只阻塞对应工包；执行状态以实际平台读回和最新有效授权为准。
+
+## 原治理迁移历史快照
+
 协议目标版本 1.1.0 · 初始治理迁移候选。产品维护 P3 / BACKLOG（PAUSED），不因治理同步而恢复；无有效产品派单。仅 Dot 维护经审定的里程碑快照。
 
 - 快照核对：2026-12-25 UTC；默认分支 `main`，盘点时基线 `abbf2c5957d958438647ffed19c4cf8c997730b5`（0.23.5），与公开上游 main 一致。此为迁移起点，不是迁移合入后的提交。
